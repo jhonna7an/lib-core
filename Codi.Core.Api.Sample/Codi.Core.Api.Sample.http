@@ -1,0 +1,6 @@
+@Codi.Core.Api.Sample_HostAddress = http://localhost:5186
+
+GET {{Codi.Core.Api.Sample_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

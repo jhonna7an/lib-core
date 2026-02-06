@@ -1,0 +1,256 @@
+[
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceAController",
+    "Method": "CallBadRequest",
+    "RelativePath": "api/service-a/call-bad-request",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceAController",
+    "Method": "CallConflict",
+    "RelativePath": "api/service-a/call-conflict",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceAController",
+    "Method": "CallCustom",
+    "RelativePath": "api/service-a/call-custom/{statusCode}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "statusCode",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceAController",
+    "Method": "CallForbidden",
+    "RelativePath": "api/service-a/call-forbidden",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceAController",
+    "Method": "CallNotFound",
+    "RelativePath": "api/service-a/call-not-found",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceAAuthController",
+    "Method": "CallProtected",
+    "RelativePath": "api/service-a/call-protected",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceAAuthController",
+    "Method": "CallProtectedWithRetry",
+    "RelativePath": "api/service-a/call-protected-retry",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maxRetries",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceAController",
+    "Method": "CallSuccess",
+    "RelativePath": "api/service-a/call-success",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceAController",
+    "Method": "CallTimeout",
+    "RelativePath": "api/service-a/call-timeout",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceAController",
+    "Method": "CallUnauthorized",
+    "RelativePath": "api/service-a/call-unauthorized",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceBAuthController",
+    "Method": "GetProtectedResource",
+    "RelativePath": "api/service-b/auth/protected",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceBAuthController",
+    "Method": "GetProtectedUnstable",
+    "RelativePath": "api/service-b/auth/protected-unstable",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceBAuthController",
+    "Method": "SetRejectCount",
+    "RelativePath": "api/service-b/auth/reject-next/{count}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "count",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceBAuthController",
+    "Method": "GetToken",
+    "RelativePath": "api/service-b/auth/token",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceBController",
+    "Method": "ThrowBadRequest",
+    "RelativePath": "api/service-b/bad-request",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceBController",
+    "Method": "ThrowConflict",
+    "RelativePath": "api/service-b/conflict",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceBController",
+    "Method": "ThrowCustom",
+    "RelativePath": "api/service-b/custom/{statusCode}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "statusCode",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceBController",
+    "Method": "ThrowForbidden",
+    "RelativePath": "api/service-b/forbidden",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceBController",
+    "Method": "ThrowNotFound",
+    "RelativePath": "api/service-b/not-found",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceBController",
+    "Method": "ThrowServiceUnavailable",
+    "RelativePath": "api/service-b/service-unavailable",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceBController",
+    "Method": "Success",
+    "RelativePath": "api/service-b/success",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceBController",
+    "Method": "ThrowTimeout",
+    "RelativePath": "api/service-b/timeout",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Codi.Core.Api.Sample.Controllers.ServiceBController",
+    "Method": "ThrowUnauthorized",
+    "RelativePath": "api/service-b/unauthorized",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Repositorios\\Teco\\codi.Libs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|d:\\repositorios\\teco\\codi.libs\\pddu.features.infraestructure\\services\\exceptionhandler\\factories\\exceptionhandlerfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|solutionrelative:pddu.features.infraestructure\\services\\exceptionhandler\\factories\\exceptionhandlerfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|d:\\repositorios\\teco\\codi.libs\\pddu.features.infraestructure\\services\\exceptionhandler\\strategies\\baseactionexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|solutionrelative:pddu.features.infraestructure\\services\\exceptionhandler\\strategies\\baseactionexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|d:\\repositorios\\teco\\codi.libs\\pddu.features.infraestructure\\features\\errorstack\\exceptionstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|solutionrelative:pddu.features.infraestructure\\features\\errorstack\\exceptionstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|d:\\repositorios\\teco\\codi.libs\\pddu.features.infraestructure\\features\\errorstack\\exceptionstackcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|solutionrelative:pddu.features.infraestructure\\features\\errorstack\\exceptionstackcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|d:\\repositorios\\teco\\codi.libs\\pddu.features.infraestructure\\features\\errorstack\\exceptionstackdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|solutionrelative:pddu.features.infraestructure\\features\\errorstack\\exceptionstackdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|d:\\repositorios\\teco\\codi.libs\\pddu.features.infraestructure\\features\\errorstack\\exceptionstackextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|solutionrelative:pddu.features.infraestructure\\features\\errorstack\\exceptionstackextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|d:\\repositorios\\teco\\codi.libs\\pddu.features.infraestructure\\features\\errorstack\\exceptionstackserverdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|solutionrelative:pddu.features.infraestructure\\features\\errorstack\\exceptionstackserverdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|d:\\repositorios\\teco\\codi.libs\\pddu.features.infraestructure\\features\\errorstack\\exceptionstatusenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|solutionrelative:pddu.features.infraestructure\\features\\errorstack\\exceptionstatusenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|d:\\repositorios\\teco\\codi.libs\\pddu.features.infraestructure\\features\\exceptions\\infrastructureexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|solutionrelative:pddu.features.infraestructure\\features\\exceptions\\infrastructureexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|d:\\repositorios\\teco\\codi.libs\\pddu.features.infraestructure\\features\\exceptions\\authenticationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|solutionrelative:pddu.features.infraestructure\\features\\exceptions\\authenticationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|d:\\repositorios\\teco\\codi.libs\\pddu.features.infraestructure\\services\\environments\\environmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|solutionrelative:pddu.features.infraestructure\\services\\environments\\environmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jhonn\\Repositorios\\Teco\\ms-orquestador-ability\\ms-orquestador-ability.Infraestructure\\ms-orquestador-ability.Infraestructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jhonn\\Repositorios\\Teco\\ms-orquestador-ability\\ms-orquestador-ability.Infraestructure\\Repositories\\WorkflowRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|d:\\repositorios\\teco\\codi.libs\\pddu.features.infraestructure\\services\\http\\httpclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C908E89-E70E-458F-B08E-4DCC940D934C}|PDDU.Features.Infraestructure\\PDDU.Features.csproj|solutionrelative:pddu.features.infraestructure\\services\\http\\httpclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1391,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExceptionHandlerFactory.cs",
+              "DocumentMoniker": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Services\\ExceptionHandler\\Factories\\ExceptionHandlerFactory.cs",
+              "RelativeDocumentMoniker": "PDDU.Features.Infraestructure\\Services\\ExceptionHandler\\Factories\\ExceptionHandlerFactory.cs",
+              "ToolTip": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Services\\ExceptionHandler\\Factories\\ExceptionHandlerFactory.cs",
+              "RelativeToolTip": "PDDU.Features.Infraestructure\\Services\\ExceptionHandler\\Factories\\ExceptionHandlerFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxMAAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:28:37.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BaseActionExceptionHandler.cs",
+              "DocumentMoniker": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Services\\ExceptionHandler\\Strategies\\BaseActionExceptionHandler.cs",
+              "RelativeDocumentMoniker": "PDDU.Features.Infraestructure\\Services\\ExceptionHandler\\Strategies\\BaseActionExceptionHandler.cs",
+              "ToolTip": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Services\\ExceptionHandler\\Strategies\\BaseActionExceptionHandler.cs",
+              "RelativeToolTip": "PDDU.Features.Infraestructure\\Services\\ExceptionHandler\\Strategies\\BaseActionExceptionHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:28:32.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ExceptionStack.cs",
+              "DocumentMoniker": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStack.cs",
+              "RelativeDocumentMoniker": "PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStack.cs",
+              "ToolTip": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStack.cs",
+              "RelativeToolTip": "PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:28:07.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExceptionStackContext.cs",
+              "DocumentMoniker": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStackContext.cs",
+              "RelativeDocumentMoniker": "PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStackContext.cs",
+              "ToolTip": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStackContext.cs",
+              "RelativeToolTip": "PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStackContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:28:06.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExceptionStackDetail.cs",
+              "DocumentMoniker": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStackDetail.cs",
+              "RelativeDocumentMoniker": "PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStackDetail.cs",
+              "ToolTip": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStackDetail.cs",
+              "RelativeToolTip": "PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStackDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:28:05.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ExceptionStackExtension.cs",
+              "DocumentMoniker": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStackExtension.cs",
+              "RelativeDocumentMoniker": "PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStackExtension.cs",
+              "ToolTip": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStackExtension.cs",
+              "RelativeToolTip": "PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStackExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:28:04.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ExceptionStackServerDetail.cs",
+              "DocumentMoniker": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStackServerDetail.cs",
+              "RelativeDocumentMoniker": "PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStackServerDetail.cs",
+              "ToolTip": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStackServerDetail.cs",
+              "RelativeToolTip": "PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStackServerDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:28:03.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ExceptionStatusEnum.cs",
+              "DocumentMoniker": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStatusEnum.cs",
+              "RelativeDocumentMoniker": "PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStatusEnum.cs",
+              "ToolTip": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStatusEnum.cs",
+              "RelativeToolTip": "PDDU.Features.Infraestructure\\Features\\ErrorStack\\ExceptionStatusEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:28:02.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InfrastructureException.cs",
+              "DocumentMoniker": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Features\\Exceptions\\InfrastructureException.cs",
+              "RelativeDocumentMoniker": "PDDU.Features.Infraestructure\\Features\\Exceptions\\InfrastructureException.cs",
+              "ToolTip": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Features\\Exceptions\\InfrastructureException.cs",
+              "RelativeToolTip": "PDDU.Features.Infraestructure\\Features\\Exceptions\\InfrastructureException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:27:49.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthenticationException.cs",
+              "DocumentMoniker": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Features\\Exceptions\\AuthenticationException.cs",
+              "RelativeDocumentMoniker": "PDDU.Features.Infraestructure\\Features\\Exceptions\\AuthenticationException.cs",
+              "ToolTip": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Features\\Exceptions\\AuthenticationException.cs",
+              "RelativeToolTip": "PDDU.Features.Infraestructure\\Features\\Exceptions\\AuthenticationException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:33:43.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EnvironmentService.cs",
+              "DocumentMoniker": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Services\\Environments\\EnvironmentService.cs",
+              "RelativeDocumentMoniker": "PDDU.Features.Infraestructure\\Services\\Environments\\EnvironmentService.cs",
+              "ToolTip": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Services\\Environments\\EnvironmentService.cs",
+              "RelativeToolTip": "PDDU.Features.Infraestructure\\Services\\Environments\\EnvironmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T13:41:21.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HttpClientService.cs",
+              "DocumentMoniker": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Services\\Http\\HttpClientService.cs",
+              "RelativeDocumentMoniker": "PDDU.Features.Infraestructure\\Services\\Http\\HttpClientService.cs",
+              "ToolTip": "D:\\Repositorios\\Teco\\codi.Libs\\PDDU.Features.Infraestructure\\Services\\Http\\HttpClientService.cs",
+              "RelativeToolTip": "PDDU.Features.Infraestructure\\Services\\Http\\HttpClientService.cs",
+              "ViewState": "AgIAAOwAAAAAAAAAAADwvwIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T01:36:26.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ms-orquestador-ability.Infraestructure.csproj",
+              "DocumentMoniker": "C:\\Users\\jhonn\\Repositorios\\Teco\\ms-orquestador-ability\\ms-orquestador-ability.Infraestructure\\ms-orquestador-ability.Infraestructure.csproj",
+              "ToolTip": "C:\\Users\\jhonn\\Repositorios\\Teco\\ms-orquestador-ability\\ms-orquestador-ability.Infraestructure\\ms-orquestador-ability.Infraestructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-25T01:24:09.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WorkflowRepository.cs",
+              "DocumentMoniker": "C:\\Users\\jhonn\\Repositorios\\Teco\\ms-orquestador-ability\\ms-orquestador-ability.Infraestructure\\Repositories\\WorkflowRepository.cs",
+              "ToolTip": "C:\\Users\\jhonn\\Repositorios\\Teco\\ms-orquestador-ability\\ms-orquestador-ability.Infraestructure\\Repositories\\WorkflowRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T01:24:07.072Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 223,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

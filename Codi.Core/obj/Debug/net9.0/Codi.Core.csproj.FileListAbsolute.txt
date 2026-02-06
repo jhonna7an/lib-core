@@ -1,0 +1,12 @@
+D:\Repositorios\Teco\Codi.Core\Codi.Core\bin\Debug\net9.0\Codi.Core.deps.json
+D:\Repositorios\Teco\Codi.Core\Codi.Core\bin\Debug\net9.0\Codi.Core.dll
+D:\Repositorios\Teco\Codi.Core\Codi.Core\bin\Debug\net9.0\Codi.Core.pdb
+D:\Repositorios\Teco\Codi.Core\Codi.Core\obj\Debug\net9.0\Codi.Core.csproj.AssemblyReference.cache
+D:\Repositorios\Teco\Codi.Core\Codi.Core\obj\Debug\net9.0\Codi.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Repositorios\Teco\Codi.Core\Codi.Core\obj\Debug\net9.0\Codi.Core.AssemblyInfoInputs.cache
+D:\Repositorios\Teco\Codi.Core\Codi.Core\obj\Debug\net9.0\Codi.Core.AssemblyInfo.cs
+D:\Repositorios\Teco\Codi.Core\Codi.Core\obj\Debug\net9.0\Codi.Core.csproj.CoreCompileInputs.cache
+D:\Repositorios\Teco\Codi.Core\Codi.Core\obj\Debug\net9.0\Codi.Core.dll
+D:\Repositorios\Teco\Codi.Core\Codi.Core\obj\Debug\net9.0\refint\Codi.Core.dll
+D:\Repositorios\Teco\Codi.Core\Codi.Core\obj\Debug\net9.0\Codi.Core.pdb
+D:\Repositorios\Teco\Codi.Core\Codi.Core\obj\Debug\net9.0\ref\Codi.Core.dll
